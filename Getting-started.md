@@ -11,4 +11,5 @@ Keycat is also available in a portable mode. To use it, follow the same process 
 > You only have to use the `portable` argument the first time you run keycat in portable mode.
 
 Keycat will create a few files and directories and then start up the game client. This works since keycat can act as both as the installer and as the game client.
-
+# Uninstalling
+Simply run keycat with the `uninstall` command line argument, and it will start the uninstaller. On Windows, you can also do Control panel > Uninstall a program > Keycat > Uninstall.
